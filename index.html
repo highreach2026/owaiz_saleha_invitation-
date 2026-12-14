@@ -107,7 +107,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 .names{font-size:clamp(44px,11vw,76px);line-height:1.05}
 </style></head><body class="locked">
 
-<div id="env"><img id="envf" alt="" src="envframes/os001.jpg"><div class="tap">TAP TO OPEN</div></div>
+<div id="env"><img id="envf" alt="" src="envframes/os001.jpg?v=2"><div class="tap">TAP TO OPEN</div></div>
 <canvas id="petals"></canvas>
 <div id="music" title="music">♪</div>
 <audio id="audio" loop preload="auto" src="track.m4a"></audio>
@@ -195,7 +195,7 @@ document.querySelectorAll('svg.rule').forEach(s=>{add(s,'line',{x1:6,y1:10,x2:90
 // envelope
 const env=document.getElementById('env'),audio=document.getElementById('audio');
 const FR=80,FEXT='jpg',FPRE='os',FPS=20;const frames=[];let loaded=0,nextF=2;
-function pre(){if(nextF>FR)return;const i=nextF++,im=new Image();im.onload=im.onerror=()=>{loaded++;pre()};im.src=`envframes/${FPRE}${String(i).padStart(3,'0')}.${FEXT}`;frames[i]=im}
+function pre(){if(nextF>FR)return;const i=nextF++,im=new Image();im.onload=im.onerror=()=>{if(im.decode)im.decode().catch(()=>{});loaded++;pre()};im.src=`envframes/${FPRE}${String(i).padStart(3,'0')}.${FEXT}?v=2`;frames[i]=im}
 for(let k=0;k<6;k++)pre();
 const envf=document.getElementById('envf');
 env.addEventListener('click',()=>{if(env.classList.contains('pre'))return;env.classList.add('pre');audio.volume=.8;audio.play().catch(()=>{});
