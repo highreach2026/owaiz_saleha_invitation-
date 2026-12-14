@@ -26,9 +26,10 @@ jobs:
 
       - name: Assemble static site
         run: |
-          mkdir -p _site
+          mkdir -p _site/art _site/envframes
           cp index.html track.m4a _site/
-          cp -r art envframes _site/
+          cp art/01-hero-garden.jpg art/02-envelope.jpg art/03-paper-border.jpg art/06-palace-nikah.jpg art/07-dua-mosque.jpg art/08-wax-seal.jpg art/os-logo.png _site/art/
+          cp envframes/os*.jpg _site/envframes/
           touch _site/.nojekyll
 
       - name: Upload Pages artifact
