@@ -62,8 +62,6 @@ h3{font-size:clamp(30px,8vw,44px)}
 .paper .gold,.paper .gold.rev.on{background:linear-gradient(180deg,#e8c670 0%,#c59838 52%,#8b641c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 2px 4px rgba(59,26,34,.38))}
 .pglogo,.pglogo.rev.on{display:block;width:68px;height:auto;margin:0 auto 14px;filter:drop-shadow(0 2px 4px rgba(74,13,28,.22))}
 .pglogo.top,.pglogo.top.rev.on{position:absolute;top:26%;left:0;right:0;margin:0 auto;z-index:2}
-#env .envlogo{position:absolute;top:6%;left:0;right:0;margin:0 auto;width:96px;height:auto;z-index:6;pointer-events:none;filter:drop-shadow(0 0 10px rgba(247,241,230,.95)) drop-shadow(0 2px 6px rgba(47,8,18,.35));transition:opacity .4s}
-#env.pre .envlogo{opacity:0}
 .btn{display:inline-flex;align-items:center;gap:8px;margin:8px 5px 0;padding:12px 20px;border:1px solid var(--G);border-radius:40px;color:var(--bur);font-family:'Cinzel',serif;font-style:normal;font-weight:400;font-size:12px;letter-spacing:.14em;text-decoration:none;background:rgba(255,255,255,.55)}
 .art .btn{color:var(--g1);background:rgba(47,8,18,.45)}
 .btn:active{transform:scale(.97)}
@@ -123,7 +121,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 .names{font-size:clamp(56px,14.5vw,84px);line-height:1.02}
 </style></head><body class="locked">
 
-<div id="env"><img id="envf" alt="" src="envframes/os001.jpg?v=2"><img class="envlogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S"><div class="tap">TAP TO OPEN</div></div>
+<div id="env"><img id="envf" alt="" src="envframes/os001.jpg?v=3"><div class="tap">TAP TO OPEN</div></div>
 <canvas id="petals"></canvas>
 <div id="music" title="music">♪</div>
 <audio id="audio" loop preload="auto" src="track.m4a"></audio>
@@ -207,7 +205,7 @@ document.querySelectorAll('svg.rule').forEach(s=>{add(s,'line',{x1:6,y1:10,x2:90
 // envelope
 const env=document.getElementById('env'),audio=document.getElementById('audio');
 const FR=80,FEXT='jpg',FPRE='os',FPS=20;const frames=[];let loaded=0,nextF=2;
-function pre(){if(nextF>FR)return;const i=nextF++,im=new Image();im.onload=im.onerror=()=>{if(im.decode)im.decode().catch(()=>{});loaded++;pre()};im.src=`envframes/${FPRE}${String(i).padStart(3,'0')}.${FEXT}?v=2`;frames[i]=im}
+function pre(){if(nextF>FR)return;const i=nextF++,im=new Image();im.onload=im.onerror=()=>{if(im.decode)im.decode().catch(()=>{});loaded++;pre()};im.src=`envframes/${FPRE}${String(i).padStart(3,'0')}.${FEXT}?v=3`;frames[i]=im}
 for(let k=0;k<6;k++)pre();
 const envf=document.getElementById('envf');
 env.addEventListener('click',()=>{if(env.classList.contains('pre'))return;env.classList.add('pre');audio.volume=.8;audio.play().catch(()=>{});
