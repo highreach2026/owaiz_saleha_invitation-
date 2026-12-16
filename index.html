@@ -10,6 +10,7 @@
 <link rel="preload" href="fonts/NotoSerifDisplay-ExtraCondensed-ExtraBoldItalic-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/NotoSerifDisplay-BoldItalic-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://use.typekit.net/sku8eam.css">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;600&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:'Noto Serif Display';font-style:italic;font-weight:700;font-stretch:100%;font-display:swap;src:url(fonts/NotoSerifDisplay-BoldItalic-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -24,7 +25,7 @@ html::before{content:'';position:fixed;inset:0;background:rgba(31,5,16,.86);z-in
 body{position:relative;max-width:480px;margin:0 auto;background:var(--bur2);color:var(--ink);font-family:'Noto Serif Display',serif;font-style:italic;font-weight:700;font-stretch:100%;font-size:17px;line-height:1.55;overflow-x:hidden;box-shadow:0 0 80px rgba(0,0,0,.6)}
 body.locked{overflow:hidden;height:100vh}
 .gold{background:linear-gradient(180deg,var(--g1),var(--g2) 55%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
-.script{font-family:'Noto Serif Display',serif;font-style:italic;font-weight:800;font-stretch:62.5%;line-height:1.06;letter-spacing:.02em;padding:0 .08em}
+.script{font-family:'alana',cursive;font-style:normal;font-weight:400;font-stretch:normal;line-height:1.18;letter-spacing:0;padding:0 .12em}
 .caps{font-family:'Cinzel',serif;font-style:normal;font-weight:400;letter-spacing:.2em;text-transform:uppercase}
 .it{font-style:italic}
 .ar{font-family:'Amiri',serif;font-style:normal;font-weight:400;direction:rtl;line-height:1.8}
@@ -179,13 +180,10 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 </section>
 
 <!-- CLOSING -->
-<section class="art center" data-bg="art/01-hero-garden.jpg">
-  <div class="bg"></div><div class="veil" style="background:rgba(47,8,18,.25)"></div>
+<section class="art" data-bg="art/01-hero-garden.jpg">
+  <div class="bg"></div><div class="veil"></div>
   <div class="in">
-    <img class="rev" src="art/os-logo.png?v=2" alt="Owaiz weds Saleha" style="width:270px;max-width:100%;height:auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.55))">
-    <div class="rev caps" style="font-size:13px;margin-top:10px" id="daterange2">26th Jan 2027</div>
-    <h2 class="rev script gold" style="margin-top:16px;font-size:clamp(34px,9vw,48px)">Hope to see you there!</h2>
-    <div class="rev" style="margin-top:18px"><a class="btn" id="share" href="#">↗ Share invitation</a></div>
+    <div class="rev"><a class="btn" id="share" href="#">↗ Share invitation</a></div>
   </div>
 </section>
 
