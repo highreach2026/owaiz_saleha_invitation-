@@ -60,9 +60,10 @@ h3{font-size:clamp(30px,8vw,44px)}
 .rev.on{opacity:1;transform:none}
 .gold,.gold.rev.on{filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
 .paper .gold,.paper .gold.rev.on{background:linear-gradient(180deg,#e8c670 0%,#c59838 52%,#8b641c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 2px 4px rgba(59,26,34,.38))}
-.pglogo,.pglogo.rev.on{display:block;width:68px;height:auto;margin:0 auto 14px;filter:drop-shadow(0 2px 4px rgba(74,13,28,.18))}
-.art .pglogo,.art .pglogo.rev.on{filter:brightness(0) invert(1) drop-shadow(0 2px 5px rgba(0,0,0,.32))}
+.pglogo,.pglogo.rev.on{display:block;width:68px;height:auto;margin:0 auto 14px;filter:drop-shadow(0 2px 4px rgba(74,13,28,.22))}
 .pglogo.top,.pglogo.top.rev.on{position:absolute;top:26%;left:0;right:0;margin:0 auto;z-index:2}
+#env .envlogo{position:absolute;top:max(28px,env(safe-area-inset-top));left:0;right:0;margin:0 auto;width:72px;height:auto;z-index:5;pointer-events:none;filter:drop-shadow(0 2px 4px rgba(74,13,28,.25));transition:opacity .4s}
+#env.pre .envlogo{opacity:0}
 .btn{display:inline-flex;align-items:center;gap:8px;margin:8px 5px 0;padding:12px 20px;border:1px solid var(--G);border-radius:40px;color:var(--bur);font-family:'Cinzel',serif;font-style:normal;font-weight:400;font-size:12px;letter-spacing:.14em;text-decoration:none;background:rgba(255,255,255,.55)}
 .art .btn{color:var(--g1);background:rgba(47,8,18,.45)}
 .btn:active{transform:scale(.97)}
@@ -122,7 +123,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 .names{font-size:clamp(56px,14.5vw,84px);line-height:1.02}
 </style></head><body class="locked">
 
-<div id="env"><img id="envf" alt="" src="envframes/os001.jpg?v=2"><div class="tap">TAP TO OPEN</div></div>
+<div id="env"><img id="envf" alt="" src="envframes/os001.jpg?v=2"><img class="envlogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S"><div class="tap">TAP TO OPEN</div></div>
 <canvas id="petals"></canvas>
 <div id="music" title="music">♪</div>
 <audio id="audio" loop preload="auto" src="track.m4a"></audio>
@@ -130,7 +131,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <!-- HERO: garden -->
 <section class="art" data-bg="art/01-hero-garden.jpg">
   <div class="bg"></div><div class="veil"></div>
-  <img class="rev pglogo top" src="art/os-heart-logo.png" alt="O &amp; S" style="width:78px">
+  <img class="rev pglogo top" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:78px">
   <div class="in">
     <h1 class="rev script gold names">Owaiz</h1>
     <div class="rev script gold" style="font-size:38px;line-height:1.05;margin:2px 0">&amp;</div>
@@ -160,7 +161,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <section class="art" data-ev="valima" data-bg="art/06-palace-nikah.jpg">
   <div class="bg"></div><div class="veil"></div>
   <div class="in" style="padding-bottom:12svh">
-    <img class="rev pglogo" src="art/os-heart-logo.png" alt="O &amp; S" style="width:76px;margin-bottom:14px">
+    <img class="rev pglogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:76px;margin-bottom:14px">
     <div class="rev caps" style="font-size:13px">The celebration begins in</div>
     <div class="cd rev" style="margin-top:14px"><div><b class="cdd">00</b><span>days</span></div><div><b class="cdh">00</b><span>hrs</span></div><div><b class="cdm">00</b><span>min</span></div><div><b class="cds">00</b><span>sec</span></div></div>
   </div>
@@ -179,7 +180,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <section class="art center" data-bg="art/07-dua-mosque.jpg">
   <div class="bg"></div><div class="veil" style="background:rgba(47,8,18,.25)"></div>
   <div class="in">
-    <img class="rev pglogo" src="art/os-heart-logo.png" alt="O &amp; S" style="width:64px;margin-bottom:12px">
+    <img class="rev pglogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:64px;margin-bottom:12px">
     <div class="rev ar gold" style="font-size:30px">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ<br>بَيْنَكُمَا فِي خَيْرٍ</div>
     <svg class="rule rev" viewBox="0 0 220 20"></svg>
     <div class="rev" style="font-size:19px;font-weight:700;font-style:italic;color:#fff;line-height:1.45">Bārakallāhu laka, wa<br>bāraka ‘alayka, wa jama‘a<br>baynakumā fī khayr.</div>
@@ -191,7 +192,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <!-- CLOSING -->
 <section class="art" data-bg="art/01-hero-garden.jpg">
   <div class="bg"></div><div class="veil"></div>
-  <img class="rev pglogo top" src="art/os-heart-logo.png" alt="O &amp; S" style="width:86px">
+  <img class="rev pglogo top" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:86px">
   <div class="in">
     <div class="rev"><a class="btn" id="share" href="#">↗ Share invitation</a></div>
   </div>
