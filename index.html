@@ -143,18 +143,17 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
   <h2 class="rev script gold">Saleha</h2>
   <div class="rev sm">D/O of Tahera and Late Mohammed Obaid Patel</div>
   <svg class="rule rev" viewBox="0 0 220 20"></svg>
-  <div class="rev it" style="font-size:22px;line-height:1.15;padding-bottom:0">In Sha Allah</div>
-  <div class="rev" style="margin-top:12px"><span class="btn" style="margin:0;cursor:default;font-size:13px;letter-spacing:.2em;padding:10px 24px">26th Jan 2027</span></div>
-  <div class="rev caps" style="font-size:12px;margin-top:12px">Tuesday onwards</div>
+  <div class="rev it" style="font-size:20px;line-height:1.15;padding-bottom:0">In Sha Allah</div>
+  <h2 class="rev script gold" style="font-size:clamp(38px,10vw,54px);margin-top:2px">Valima</h2>
+  <div class="rev" style="margin-top:10px"><span class="btn" style="margin:0;cursor:default;font-size:13px;letter-spacing:.2em;padding:9px 22px">26th Jan 2027</span></div>
+  <div class="rev caps" style="font-size:12px;margin-top:10px">Tuesday onwards</div>
 </section>
 
 <!-- VALIMA -->
 <section class="art" data-ev="valima" data-bg="art/06-palace-nikah.jpg">
   <div class="bg"></div><div class="veil"></div>
   <div class="in" style="padding-bottom:12svh">
-    <div class="rev it sm" style="color:#eadcc8;font-size:19px;line-height:1.1;margin-bottom:-4px">In Sha Allah</div>
-    <h2 class="rev script gold" style="font-size:clamp(54px,14vw,82px);margin-top:0">Valima</h2>
-    <div class="rev caps" style="font-size:13px;margin-top:12px">The celebration begins in</div>
+    <div class="rev caps" style="font-size:13px">The celebration begins in</div>
     <div class="cd rev" style="margin-top:14px"><div><b class="cdd">00</b><span>days</span></div><div><b class="cdh">00</b><span>hrs</span></div><div><b class="cdm">00</b><span>min</span></div><div><b class="cds">00</b><span>sec</span></div></div>
   </div>
 </section>
@@ -231,11 +230,11 @@ document.querySelectorAll('[data-ics]').forEach(a=>a.addEventListener('click',e=
 document.getElementById('share').addEventListener('click',e=>{e.preventDefault();const d={title:'Valima — Owaiz & Saleha',text:'Shaista & Riyaz request your gracious presence for the Valima of their son Owaiz & Saleha on Tuesday, 26th Jan 2027 — tap to open the invitation',url:location.href};
  if(navigator.share)navigator.share(d);else location.href=`https://wa.me/?text=${encodeURIComponent(d.text+' '+d.url)}`;});
 
-// petals
+// floating small hearts
 const cv=document.getElementById('petals'),cx=cv.getContext('2d');let W,H;const P=[];
 function size(){W=cv.width=innerWidth*devicePixelRatio;H=cv.height=innerHeight*devicePixelRatio}size();addEventListener('resize',size);
-for(let i=0;i<22;i++)P.push({x:Math.random(),y:Math.random(),r:(2.5+Math.random()*4)*devicePixelRatio,v:.00022+Math.random()*.00035,ph:Math.random()*6.28,a:.35+Math.random()*.4,c:Math.random()<.5?'122,20,40':'235,170,180'});
-(function loop(t){cx.clearRect(0,0,W,H);P.forEach(p=>{p.y+=p.v;if(p.y>1.05)p.y=-.05;const x=(p.x+Math.sin(t/2500+p.ph)*.02)*W,y=p.y*H;
- cx.save();cx.translate(x,y);cx.rotate(t/900+p.ph);cx.fillStyle=`rgba(${p.c},${p.a})`;cx.beginPath();cx.ellipse(0,0,p.r,p.r*.55,0,0,6.283);cx.fill();cx.restore();});requestAnimationFrame(loop)})(0);
+for(let i=0;i<22;i++)P.push({x:Math.random(),y:Math.random(),r:(3.2+Math.random()*3.8)*devicePixelRatio,v:.00022+Math.random()*.00035,ph:Math.random()*6.28,a:.38+Math.random()*.42,c:Math.random()<.5?'155,24,48':'235,170,180'});
+(function loop(t){cx.clearRect(0,0,W,H);P.forEach(p=>{p.y+=p.v;if(p.y>1.05)p.y=-.05;const x=(p.x+Math.sin(t/2500+p.ph)*.02)*W,y=p.y*H,s=p.r*1.15;
+ cx.save();cx.translate(x,y);cx.rotate(Math.sin(t/1200+p.ph)*.35);cx.fillStyle=`rgba(${p.c},${p.a})`;cx.beginPath();cx.moveTo(0,s*.4);cx.bezierCurveTo(s*1.25,-s*.45,s*.7,-s*1.3,0,-s*.42);cx.bezierCurveTo(-s*.7,-s*1.3,-s*1.25,-s*.45,0,s*.4);cx.fill();cx.restore();});requestAnimationFrame(loop)})(0);
 </script>
 </body></html>
