@@ -84,6 +84,7 @@ h3{font-size:clamp(30px,8vw,44px)}
 /* countdown */
 .cd{display:flex;gap:12px;justify-content:center;margin-top:18px}
 .cd div{min-width:64px}.cd b{display:block;font-family:'Cinzel',serif;font-style:normal;font-size:36px;font-weight:400;color:var(--bur)}.cd span{font-family:'Cinzel',serif;font-style:normal;font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2)}
+.art .cd b{color:var(--g1)}.art .cd span{color:#eadcc8}
 /* timeline */
 .tl{position:relative;margin:26px auto 0;max-width:340px;text-align:left}
 .tl::before{content:"";position:absolute;left:92px;top:6px;bottom:6px;width:1px;background:var(--G);transform:scaleY(0);transform-origin:top;transition:transform 1.4s ease .3s}
@@ -124,9 +125,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <section class="art" data-bg="art/01-hero-garden.jpg">
   <div class="bg"></div><div class="veil"></div>
   <div class="in">
-    <div class="rev ar gold" style="font-size:30px">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
-    <div class="rev caps" style="font-size:12px;margin-top:8px">Valima Invitation</div>
-    <h1 class="rev script gold names" style="margin-top:14px">Owaiz</h1>
+    <h1 class="rev script gold names">Owaiz</h1>
     <div class="rev script gold" style="font-size:38px;line-height:1.05;margin:2px 0">&amp;</div>
     <h1 class="rev script gold names">Saleha</h1>
     <div class="rev caps" style="font-size:13px;margin-top:14px" id="daterange">26th Jan 2027</div>
@@ -145,8 +144,8 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
   <div class="rev sm">D/O of Tahera and Late Mohammed Obaid Patel</div>
   <svg class="rule rev" viewBox="0 0 220 20"></svg>
   <div class="rev it" style="font-size:22px;line-height:1.15;padding-bottom:0">In Sha Allah</div>
-  <div class="rev caps" style="font-size:13px;margin-top:2px">The celebration begins in</div>
-  <div class="cd rev"><div><b class="cdd">00</b><span>days</span></div><div><b class="cdh">00</b><span>hrs</span></div><div><b class="cdm">00</b><span>min</span></div><div><b class="cds">00</b><span>sec</span></div></div>
+  <div class="rev" style="margin-top:12px"><span class="btn" style="margin:0;cursor:default;font-size:13px;letter-spacing:.2em;padding:10px 24px">26th Jan 2027</span></div>
+  <div class="rev caps" style="font-size:12px;margin-top:12px">Tuesday onwards</div>
 </section>
 
 <!-- VALIMA -->
@@ -155,8 +154,8 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
   <div class="in" style="padding-bottom:12svh">
     <div class="rev it sm" style="color:#eadcc8;font-size:19px;line-height:1.1;margin-bottom:-4px">In Sha Allah</div>
     <h2 class="rev script gold" style="font-size:clamp(54px,14vw,82px);margin-top:0">Valima</h2>
-    <div class="rev" style="margin-top:12px"><span class="btn" style="margin:0;cursor:default;font-size:13px;letter-spacing:.2em;padding:10px 24px">26th Jan 2027</span></div>
-    <div class="rev caps" style="font-size:12px;margin-top:12px;color:#eadcc8">Tuesday onwards</div>
+    <div class="rev caps" style="font-size:13px;margin-top:12px">The celebration begins in</div>
+    <div class="cd rev" style="margin-top:14px"><div><b class="cdd">00</b><span>days</span></div><div><b class="cdh">00</b><span>hrs</span></div><div><b class="cdm">00</b><span>min</span></div><div><b class="cds">00</b><span>sec</span></div></div>
   </div>
 </section>
 <section class="paper" data-ev="valima" style="justify-content:flex-start;padding-top:200px">
