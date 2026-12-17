@@ -10,19 +10,19 @@
 <link rel="icon" type="image/png" href="art/favicon.png?v=2">
 <link rel="apple-touch-icon" href="art/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://use.typekit.net/sku8eam.css">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'tropical-avenue';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/Tropical-Avenue.ttf) format('truetype')}
 :root{--bur:#4a0d1c;--bur2:#2f0812;--ink:#3b1a22;--ink2:#6b4a52;--ivory:#f6efe2;--g1:#f3dfae;--g2:#c9a35a;--g3:#9a7a3a;--G:#c9a35a}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html{background:#1f0510 url(art/02-envelope.jpg) center/cover fixed no-repeat}
 html::before{content:'';position:fixed;inset:0;background:rgba(31,5,16,.86);z-index:-1}
-body{position:relative;max-width:480px;margin:0 auto;background:var(--bur2);color:var(--ink);font-family:'good-karma-wideupright',sans-serif;font-style:normal;font-weight:700;font-stretch:normal;font-size:17px;line-height:1.55;overflow-x:hidden;box-shadow:0 0 80px rgba(0,0,0,.6)}
+body{position:relative;max-width:480px;margin:0 auto;background:var(--bur2);color:var(--ink);font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700;font-stretch:normal;font-size:17px;line-height:1.55;overflow-x:hidden;box-shadow:0 0 80px rgba(0,0,0,.6)}
 body.locked{overflow:hidden;height:100vh}
 .gold{background:linear-gradient(180deg,var(--g1),var(--g2) 55%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
-.script{font-family:'dulcinea',cursive;font-style:normal;font-weight:400;font-stretch:normal;line-height:1.15;letter-spacing:0;padding:.25em .18em}
-.caps{font-family:'good-karma-caps',sans-serif;font-style:normal;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.script{font-family:'tropical-avenue',cursive;font-style:normal;font-weight:400;font-stretch:normal;line-height:1.15;letter-spacing:0;padding:.25em .18em}
+.caps{font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
 .it{font-style:italic}
 .ar{font-family:'Amiri',serif;font-style:normal;font-weight:400;direction:rtl;line-height:1.8}
 .c{text-align:center}
@@ -56,7 +56,7 @@ h3{font-size:clamp(30px,8vw,44px)}
 .paper .gold,.paper .gold.rev.on{background:linear-gradient(180deg,#e8c670 0%,#c59838 52%,#8b641c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 2px 4px rgba(59,26,34,.38))}
 .pglogo,.pglogo.rev.on{display:block;width:68px;height:auto;margin:0 auto 14px;filter:drop-shadow(0 2px 4px rgba(74,13,28,.22))}
 .pglogo.top,.pglogo.top.rev.on{position:absolute;top:26%;left:0;right:0;margin:0 auto;z-index:2}
-.btn{display:inline-flex;align-items:center;gap:8px;margin:8px 5px 0;padding:12px 20px;border:1px solid var(--G);border-radius:40px;color:var(--bur);font-family:'good-karma-wideupright',sans-serif;font-style:normal;font-weight:700;font-size:12px;letter-spacing:.14em;text-decoration:none;background:rgba(255,255,255,.55)}
+.btn{display:inline-flex;align-items:center;gap:8px;margin:8px 5px 0;padding:12px 20px;border:1px solid var(--G);border-radius:40px;color:var(--bur);font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700;font-size:12px;letter-spacing:.14em;text-decoration:none;background:rgba(255,255,255,.55)}
 .art .btn{color:var(--g1);background:rgba(47,8,18,.45)}
 .btn:active{transform:scale(.97)}
 /* envelope */
@@ -64,10 +64,10 @@ h3{font-size:clamp(30px,8vw,44px)}
 #env #envf{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #env .flap{clip-path:polygon(0 0,100% 0,50% 50%);transform-origin:50% 0;transition:transform 1.3s cubic-bezier(.65,0,.25,1) .55s;z-index:3;backface-visibility:hidden}
 #env .glow{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,#fff3cf 0%,#f0c878 22%,rgba(201,163,90,.3) 48%,transparent 70%);opacity:0;transition:opacity .9s ease .7s;z-index:2;mix-blend-mode:screen}
-#env .seal{position:absolute;left:50%;top:50%;width:108px;height:108px;margin:-54px 0 0 -54px;border-radius:50%;background:url(art/08-wax-seal.jpg) center/150% no-repeat;z-index:4;display:flex;align-items:center;justify-content:center;font-family:'good-karma-wideupright',sans-serif;font-style:normal;font-weight:700;font-size:34px;color:#4a0d1c;letter-spacing:-3px;text-shadow:0 1px 0 #f3dfae;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .7s ease,opacity .5s ease .3s}
+#env .seal{position:absolute;left:50%;top:50%;width:108px;height:108px;margin:-54px 0 0 -54px;border-radius:50%;background:url(art/08-wax-seal.jpg) center/150% no-repeat;z-index:4;display:flex;align-items:center;justify-content:center;font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700;font-size:34px;color:#4a0d1c;letter-spacing:-3px;text-shadow:0 1px 0 #f3dfae;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .7s ease,opacity .5s ease .3s}
 #env.pre .seal{animation:sealglow 1.1s ease forwards}
 @keyframes sealglow{0%{box-shadow:0 10px 30px rgba(0,0,0,.45)}40%{box-shadow:0 0 0 6px rgba(255,236,180,.9),0 0 60px 30px rgba(255,220,140,.85)}100%{box-shadow:0 0 0 0 rgba(255,236,180,0),0 0 0 0 rgba(255,220,140,0)}}
-#env .tap{position:absolute;left:50%;bottom:max(48px,env(safe-area-inset-bottom));transform:translateX(-50%);padding:14px 32px;border:1.5px solid var(--g1);border-radius:40px;color:#fff6dc;font-family:'good-karma-caps',sans-serif;font-style:normal;font-weight:800;font-size:14px;letter-spacing:.28em;background:rgba(47,8,18,.84);backdrop-filter:blur(6px);text-shadow:0 1px 4px rgba(0,0,0,.6);box-shadow:0 6px 24px rgba(0,0,0,.45);animation:pulse 2.2s ease-in-out infinite;cursor:pointer;z-index:5;white-space:nowrap}
+#env .tap{position:absolute;left:50%;bottom:max(48px,env(safe-area-inset-bottom));transform:translateX(-50%);padding:14px 32px;border:1.5px solid var(--g1);border-radius:40px;color:#fff6dc;font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700;font-size:14px;letter-spacing:.28em;background:rgba(47,8,18,.84);backdrop-filter:blur(6px);text-shadow:0 1px 4px rgba(0,0,0,.6);box-shadow:0 6px 24px rgba(0,0,0,.45);animation:pulse 2.2s ease-in-out infinite;cursor:pointer;z-index:5;white-space:nowrap}
 @keyframes pulse{50%{opacity:.82;transform:translateX(-50%) scale(.98)}}
 #env.go .seal{transform:scale(.6);opacity:0}
 #env.go .flap{transform:rotateX(-178deg)}
@@ -82,7 +82,7 @@ h3{font-size:clamp(30px,8vw,44px)}
 @keyframes kb{from{transform:scale(1.18) translateY(var(--py,0))}to{transform:scale(1) translateY(var(--py,0))}}
 /* countdown */
 .cd{display:flex;gap:12px;justify-content:center;margin-top:18px}
-.cd div{min-width:64px}.cd b{display:block;font-family:'good-karma-caps',sans-serif;font-style:normal;font-size:36px;font-weight:800;color:var(--bur)}.cd span{font-family:'good-karma-wideupright',sans-serif;font-style:normal;font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2)}
+.cd div{min-width:64px}.cd b{display:block;font-family:'tropical-avenue',sans-serif;font-style:normal;font-size:24px;font-weight:700;color:var(--bur)}.cd span{font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2)}
 .art .cd b{color:var(--g1)}.art .cd span{color:#eadcc8}
 /* timeline */
 .tl{position:relative;margin:26px auto 0;max-width:340px;text-align:left}
@@ -93,10 +93,10 @@ h3{font-size:clamp(30px,8vw,44px)}
 .tl.on .dot{transform:scale(1)}
 .tl.on .row:nth-child(1) .dot{transition-delay:.5s}.tl.on .row:nth-child(2) .dot{transition-delay:.9s}
 .tl .row{display:grid;grid-template-columns:78px 28px 1fr;align-items:center;margin:14px 0}
-.tl .t{font-family:'good-karma-wideupright',sans-serif;font-style:normal;font-weight:700;font-size:13px;letter-spacing:.08em;text-align:right;color:var(--ink2)}
+.tl .t{font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700;font-size:13px;letter-spacing:.08em;text-align:right;color:var(--ink2)}
 .tl .dot{width:10px;height:10px;border-radius:50%;background:var(--G);box-shadow:0 0 0 4px #f7f1e6,0 0 0 5px var(--G);margin-left:9px}
-.tl .n{font-family:'good-karma-wideupright',sans-serif;font-style:normal;font-weight:700;font-stretch:normal;font-size:32px;letter-spacing:.02em;color:var(--bur);line-height:1.05}
-.tl .n small{display:block;font-family:'good-karma-wideupright',sans-serif;font-style:normal;font-weight:700;font-stretch:normal;letter-spacing:0;font-size:14px;color:var(--ink2);margin-top:3px}
+.tl .n{font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700;font-stretch:normal;font-size:32px;letter-spacing:.02em;color:var(--bur);line-height:1.05}
+.tl .n small{display:block;font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700;font-stretch:normal;letter-spacing:0;font-size:14px;color:var(--ink2);margin-top:3px}
 /* map */
 .map{width:100%;max-width:380px;height:220px;border:1px solid var(--G);border-radius:12px;overflow:hidden;margin:18px auto 0;background:#eee}
 .map iframe{width:100%;height:100%;border:0;filter:sepia(.25) saturate(.8)}
@@ -104,11 +104,11 @@ h3{font-size:clamp(30px,8vw,44px)}
 .sealimg{width:150px;height:150px;border-radius:50%;background:url(art/08-wax-seal.jpg) center/cover;margin:0 auto 10px;box-shadow:0 14px 34px rgba(74,13,28,.35);cursor:pointer;transition:transform .5s}
 .sealimg:active{transform:scale(.95)}
 form{width:100%;max-width:380px;text-align:left;margin:16px auto 0}
-label{display:block;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--ink2);margin:14px 0 6px;font-family:'good-karma-wideupright',sans-serif;font-style:normal;font-weight:700}
+label{display:block;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--ink2);margin:14px 0 6px;font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700}
 input,select{width:100%;padding:12px 14px;background:rgba(255,255,255,.6);border:1px solid var(--G);color:var(--ink);font-family:inherit;font-size:18px;border-radius:6px}
-.chk{display:flex;gap:10px;align-items:center;font-size:16px;margin:6px 0;text-transform:none;letter-spacing:0;font-family:'good-karma-wideupright',sans-serif;font-style:normal;font-weight:700;color:var(--ink)}
+.chk{display:flex;gap:10px;align-items:center;font-size:16px;margin:6px 0;text-transform:none;letter-spacing:0;font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700;color:var(--ink)}
 .chk input{width:auto}
-button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;background:linear-gradient(180deg,#6b1a2d,#4a0d1c);color:var(--g1);font-family:'good-karma-wideupright',sans-serif;font-style:normal;font-weight:700;font-size:13px;letter-spacing:.2em;cursor:pointer}
+button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;background:linear-gradient(180deg,#6b1a2d,#4a0d1c);color:var(--g1);font-family:'tropical-avenue',sans-serif;font-style:normal;font-weight:700;font-size:13px;letter-spacing:.2em;cursor:pointer}
 #petals{position:fixed;inset:0;pointer-events:none;z-index:5}
 #music{position:fixed;right:max(16px,calc(50vw - 240px + 16px));bottom:16px;z-index:40;width:44px;height:44px;border-radius:50%;border:1px solid var(--G);background:rgba(47,8,18,.85);color:var(--g1);font-style:normal;font-weight:400;font-size:18px;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .wreath{width:190px;height:190px;margin:0 auto}
@@ -187,7 +187,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
   <img class="rev pglogo top" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:86px">
   <div class="in">
     <img class="rev" src="art/closing.gif" alt="Owaiz &amp; Saleha" style="width:100%;max-width:300px;height:auto;border-radius:16px;border:1px solid var(--G);box-shadow:0 16px 40px rgba(0,0,0,.55);margin:0 auto 20px;display:block">
-    <div class="rev"><a class="btn" id="share" href="#">↗ Share invitation</a></div>
+    <div class="rev"><a class="btn" id="share" href="#">↗️ Share invitation</a></div>
   </div>
 </section>
 
