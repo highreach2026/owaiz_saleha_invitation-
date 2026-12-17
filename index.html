@@ -27,7 +27,7 @@ html::before{content:'';position:fixed;inset:0;background:rgba(31,5,16,.86);z-in
 body{position:relative;max-width:480px;margin:0 auto;background:var(--bur2);color:var(--ink);font-family:'Noto Serif Display',serif;font-style:italic;font-weight:700;font-stretch:100%;font-size:17px;line-height:1.55;overflow-x:hidden;box-shadow:0 0 80px rgba(0,0,0,.6)}
 body.locked{overflow:hidden;height:100vh}
 .gold{background:linear-gradient(180deg,var(--g1),var(--g2) 55%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
-.script{font-family:'alana',cursive;font-style:normal;font-weight:400;font-stretch:normal;line-height:1.15;letter-spacing:0;padding:.25em .18em}
+.script{font-family:'alana',cursive;font-style:normal;font-weight:400;font-stretch:normal;line-height:1.05;letter-spacing:0;padding:.18em .16em}
 .caps{font-family:'good-karma-caps',sans-serif;font-style:normal;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
 .it{font-style:italic}
 .ar{font-family:'Amiri',serif;font-style:normal;font-weight:400;direction:rtl;line-height:1.8}
@@ -119,8 +119,10 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 #music{position:fixed;right:max(16px,calc(50vw - 240px + 16px));bottom:16px;z-index:40;width:44px;height:44px;border-radius:50%;border:1px solid var(--G);background:rgba(47,8,18,.85);color:var(--g1);font-style:normal;font-weight:400;font-size:18px;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .wreath{width:190px;height:190px;margin:0 auto}
 .names-container{display:flex;flex-direction:column;align-items:center;gap:0}
-.names-container .name{font-size:clamp(58px,17vw,84px);line-height:.85;margin:0}
-.names-container .ampersand{font-size:48px;line-height:.85;margin:0}
+.names-container .name{font-size:clamp(58px,17vw,84px);margin:0}
+.names-container .name:first-child{margin-bottom:-10px;padding-bottom:.08em}
+.names-container .ampersand{font-size:34px;line-height:1;margin:0;padding:.05em .14em}
+.names-container .name:last-child{margin-top:-10px;padding-top:.18em}
 </style></head><body class="locked">
 
 <div id="env"><img id="envf" alt="" src="art/02-envelope.jpg?v=5"><div class="tap">TAP TO OPEN</div></div>
