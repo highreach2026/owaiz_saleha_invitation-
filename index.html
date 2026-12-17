@@ -126,6 +126,17 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 .names-container{display:flex;flex-direction:column;align-items:center;gap:0}
 
 .valima-location-text{font-family:'Noto Serif Display',serif;font-style:italic;font-weight:700;letter-spacing:.02em;text-transform:none}
+
+/* Final layout overrides for full cursive flourishes and mobile slide spacing. */
+.hero .in{padding-top:16svh!important}
+.art.closing{justify-content:flex-start!important}
+.art.closing .in{padding-top:16svh!important;padding-top:max(16svh,calc(10svh + 100px))!important}
+.hero .in,.hero h1,.hero h2,.hero .names,.hero .script,.paper h1,.paper h2,.paper .names,.paper .script,.names-container{overflow:visible!important}
+.hero .script.gold,.paper .script.gold{display:inline-block!important;overflow:visible!important;line-height:1.5!important;padding:0.45em 0.65em!important;margin:-0.38em -0.65em!important;background-origin:border-box!important;-webkit-background-clip:text!important;background-clip:text!important}
+.pglogo.top{position:absolute!important;top:10svh!important;left:50%!important;transform:translateX(-50%)!important;z-index:5!important}
+.art.closing .pglogo.top{height:86px;object-fit:contain}
+.closing img[src="art/closing.gif"]{border:none!important;background:transparent!important;box-shadow:none!important;padding:0!important;max-height:36svh!important;width:auto!important;margin:0 auto 16px!important}
+.ord-th{text-transform:lowercase!important;font-size:0.56em!important;font-weight:inherit;vertical-align:super;line-height:0;margin-left:1px}
 </style></head><body class="locked">
 
 <div id="env"><img id="envf" alt="" src="art/02-envelope.jpg?v=5"><div class="tap">TAP TO OPEN</div></div>
@@ -134,7 +145,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <audio id="audio" loop preload="auto" src="track.m4a"></audio>
 
 <!-- HERO: garden -->
-<section class="art" data-bg="art/01-hero-garden.jpg">
+<section class="art hero" data-bg="art/01-hero-garden.jpg">
   <div class="bg"></div><div class="veil"></div>
   <img class="rev pglogo top" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:78px">
   <div class="in">
@@ -162,7 +173,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
   <div class="rev sm">D/O of Tahera and Late Mohammed Obaid Patel</div>
   <svg class="rule rev" viewBox="0 0 220 20"></svg>
   <div class="rev" style="font-family:'Noto Serif Display',serif;font-style:italic;font-weight:700;font-size:28px;line-height:1.2;margin-top:4px;color:var(--ink)">Valima</div>
-  <div class="rev" style="font-family:'Cinzel',serif;font-style:normal;font-weight:700;font-size:48px;line-height:1.12;letter-spacing:.06em;text-transform:uppercase;margin-top:8px;color:var(--bur)">26<sup style="font-size:0.62em;text-transform:lowercase;vertical-align:super;margin-left:1px">th</sup> Jan 2027</div>
+  <div class="rev" style="font-family:'Cinzel',serif;font-style:normal;font-weight:700;font-size:48px;line-height:1.12;letter-spacing:.06em;text-transform:uppercase;margin-top:8px;color:var(--bur)">26<sup class="ord-th">th</sup> Jan 2027</div>
   <div class="rev" style="font-family:'Cinzel',serif;font-style:normal;font-weight:600;font-size:clamp(14px, 4vw, 17px);letter-spacing:.16em;text-transform:uppercase;margin-top:8px;color:var(--ink2)">8:30 PM Onwards</div>
 </section>
 
@@ -202,8 +213,8 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <section class="art closing" data-bg="art/01-hero-garden.jpg">
   <div class="bg"></div><div class="veil"></div>
   <div class="in">
-    <img class="rev pglogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:86px;margin:0 auto 14px">
-    <img class="rev" src="art/closing.gif" alt="Owaiz &amp; Saleha" style="width:auto;max-width:260px;max-height:40svh;height:auto;display:block;margin:0 auto 18px;border-radius:14px;border:none;background:transparent;box-shadow:none;padding:0">
+    <img class="rev pglogo top" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:86px;margin:0 auto 14px">
+    <img class="rev" src="art/closing.gif" alt="Owaiz &amp; Saleha" style="width:auto;max-width:260px;max-height:36svh;height:auto;display:block;margin:0 auto 16px;border-radius:14px;border:none;background:transparent;box-shadow:none;padding:0">
     <div class="rev"><a class="btn" id="share" href="#">↗ Share invitation</a></div>
   </div>
 </section>
