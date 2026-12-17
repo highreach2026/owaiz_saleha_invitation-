@@ -36,7 +36,7 @@ body.locked{overflow:hidden;height:100vh}
 .art .bg{position:absolute;inset:-8% 0;background-size:cover;background-position:center;will-change:transform;transform:translateY(var(--py,0))}
 .art .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(47,8,18,.18) 0%,rgba(47,8,18,0) 30%,rgba(47,8,18,.25) 60%,rgba(47,8,18,.92) 100%)}
 .art .in{position:relative;padding:40px 26px 56px;text-align:center}
-.art.closing .in{width:100%;padding-top:14svh;padding-bottom:max(24px,env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center}
+.art.closing .in{width:100%;padding-top:calc(14svh + 100px);padding-bottom:max(24px,env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center}
 .art .veil{background:linear-gradient(180deg,rgba(47,8,18,.25) 0%,rgba(47,8,18,0) 25%,rgba(47,8,18,.35) 50%,rgba(47,8,18,.95) 100%)}
 .art.center{justify-content:center}
 .art.center .in{margin:0 22px;padding:38px 22px;border-radius:22px;background:rgba(47,8,18,.68);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(212,176,106,.4);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -203,8 +203,8 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <!-- CLOSING -->
 <section class="art closing" data-bg="art/01-hero-garden.jpg">
   <div class="bg"></div><div class="veil"></div>
+  <img class="rev pglogo top" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:86px">
   <div class="in">
-    <img class="rev pglogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:86px;margin:0 auto 14px">
     <img class="rev" src="art/closing.gif" alt="Owaiz &amp; Saleha" style="width:auto;max-width:260px;max-height:40svh;height:auto;display:block;margin:0 auto 18px;border-radius:14px;border:none;background:transparent;box-shadow:none;padding:0">
     <div class="rev"><a class="btn" id="share" href="#">↗ Share invitation</a></div>
   </div>
