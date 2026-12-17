@@ -232,7 +232,7 @@ const arts=[...document.querySelectorAll('.art')];
 function onScroll(){const vh=innerHeight;arts.forEach(s=>{const r=s.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;const p=(r.top+r.height/2-vh/2)/vh;s.querySelector('.bg').style.setProperty('--py',(p*-40)+'px')})}
 addEventListener('scroll',onScroll,{passive:true});
 
-// countdown to Valima (8.30 Pm onwards, 26 Jan 2027)
+// countdown to Valima (Tuesday, 26 Jan 2027, 8:00 PM IST)
 const first=new Date('2027-01-26T20:00:00+05:30');
 function tick(){let t=Math.max(0,first-Date.now());const d=Math.floor(t/864e5);t-=d*864e5;const h=Math.floor(t/36e5);t-=h*36e5;const m=Math.floor(t/6e4);const s=Math.floor((t-m*6e4)/1e3);
  [['d',d],['h',h],['m',m],['s',s]].forEach(([k,v])=>document.querySelectorAll('.cd'+k).forEach(e=>e.textContent=String(v).padStart(2,'0')))}
