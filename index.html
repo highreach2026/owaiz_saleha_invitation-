@@ -57,18 +57,15 @@ h3{font-size:clamp(30px,8vw,44px)}
 .rev{opacity:0;transform:translateY(22px) scale(.985);filter:blur(5px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1),filter 1.1s ease}
 .rev.on{filter:blur(0)}
 .rev.on{opacity:1;transform:none}
-.gold,.gold.rev.on{filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
-.paper .gold,.paper .gold.rev.on{background:linear-gradient(180deg,#e8c670 0%,#c59838 52%,#8b641c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 2px 4px rgba(59,26,34,.38))}
-.logo-wrap{position:relative;display:inline-block;width:fit-content;margin-left:auto;margin-right:auto;isolation:isolate;overflow:hidden}
-.logo-wrap::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(115deg,transparent 25%,rgba(255,246,214,.75) 50%,transparent 75%);animation:logoSweep 3.2s ease-in-out infinite}
-.logo-wrap.logo-maroon::after{-webkit-mask-image:url(art/os-heart-logo-maroon.png);mask-image:url(art/os-heart-logo-maroon.png)}
-.logo-wrap.logo-gold::after{-webkit-mask-image:url(art/os-heart-logo-g1.png);mask-image:url(art/os-heart-logo-g1.png)}
-.logo-wrap::after{-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
-.logo-wrap.top{position:absolute;top:26%;left:0;right:0;margin:0 auto;width:fit-content;z-index:2}
-.logo-wrap.top .pglogo{margin:0 auto}
-.logo-wrap .pglogo{position:relative;display:block;width:68px;height:auto;margin:0 auto 14px}
-.art .logo-wrap .pglogo{filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
-@keyframes logoSweep{from{transform:translateX(-140%)}to{transform:translateX(140%)}}
+.paper .gold,.paper .gold.rev.on{background:linear-gradient(180deg,#e8c670 0%,#c59838 52%,#8b641c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:none}
+.script.gold.name-shimmer,.script.gold.amp-shimmer{background-image:linear-gradient(110deg,#9a7a3a 15%,#c9a35a 35%,#fff6d6 50%,#c9a35a 65%,#9a7a3a 85%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:goldFlow 3.5s linear infinite}
+@keyframes goldFlow{from{background-position:200% center}to{background-position:-200% center}}
+.pglogo.rev,.pglogo.rev.on{position:relative;display:block;width:68px;height:auto;margin:0 auto 14px;filter:drop-shadow(0 2px 4px rgba(74,13,28,.22))}
+.pglogo.top{position:absolute;top:26%;left:50%;transform:translateX(-50%);z-index:2}
+.names-container .name{font-family:'dulcinea',cursive;font-size:clamp(42px,11vw,64px);line-height:1.15;padding:.25em .18em}
+.names-container .name:first-child{margin-bottom:-14px}
+.names-container .name:last-child{margin-top:-14px}
+.names-container .ampersand{font-family:'dulcinea',cursive;font-size:38px;line-height:1.15;padding:.25em .18em;margin:-8px 0}
 .btn{display:inline-flex;align-items:center;gap:8px;margin:8px 5px 0;padding:12px 20px;border:1px solid var(--G);border-radius:40px;color:var(--bur);font-family:'Cinzel',serif;font-style:normal;font-weight:400;font-size:12px;letter-spacing:.14em;text-decoration:none;background:rgba(255,255,255,.55)}
 .art .btn{color:var(--g1);background:rgba(47,8,18,.45)}
 .btn:active{transform:scale(.97)}
@@ -126,10 +123,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 #music{position:fixed;right:max(16px,calc(50vw - 240px + 16px));bottom:16px;z-index:40;width:44px;height:44px;border-radius:50%;border:1px solid var(--G);background:rgba(47,8,18,.85);color:var(--g1);font-style:normal;font-weight:400;font-size:18px;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .wreath{width:190px;height:190px;margin:0 auto}
 .names-container{display:flex;flex-direction:column;align-items:center;gap:0}
-.names-container .name{font-size:clamp(58px,17vw,84px);margin:0}
-.names-container .name:first-child{margin-bottom:-10px;padding-bottom:.08em}
-.names-container .ampersand{font-size:34px;line-height:1;margin:0;padding:.05em .14em}
-.names-container .name:last-child{margin-top:-10px;padding-top:.18em}
+
 .valima-location-text{font-family:'Noto Serif Display',serif;font-style:italic;font-weight:700;letter-spacing:.02em;text-transform:none}
 </style></head><body class="locked">
 
@@ -141,12 +135,12 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <!-- HERO: garden -->
 <section class="art" data-bg="art/01-hero-garden.jpg">
   <div class="bg"></div><div class="veil"></div>
-  <div class="logo-wrap rev logo-maroon top"><img class="pglogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:78px"></div>
+  <img class="rev pglogo top" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:78px">
   <div class="in">
     <div class="names-container">
-      <h1 class="rev script gold name names" style="font-family:'dulcinea',cursive;line-height:1.15;padding:.25em .18em;font-size:clamp(56px,14.5vw,84px)">Owaiz</h1>
-      <div class="rev script gold ampersand" style="font-family:'dulcinea',cursive;line-height:1.15;padding:.28em .2em;margin:-8px 0;font-size:38px">&amp;</div>
-      <h1 class="rev script gold name names" style="font-family:'dulcinea',cursive;line-height:1.15;padding:.25em .18em;font-size:clamp(56px,14.5vw,84px)">Saleha</h1>
+      <h1 class="rev script gold name names name-shimmer">Owaiz</h1>
+      <div class="rev script gold ampersand amp-shimmer">&amp;</div>
+      <h1 class="rev script gold name names name-shimmer">Saleha</h1>
     </div>
     <div class="rev" style="font-family:'Cinzel',serif;font-style:normal;font-weight:400;font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin-top:14px;color:var(--g1)" id="daterange">26th Jan 2027</div>
     <div class="rev" style="font-family:'Cinzel',serif;font-style:normal;font-weight:400;font-size:11px;letter-spacing:.3em;margin-top:30px;color:var(--g1)">SCROLL ↓</div>
@@ -155,14 +149,14 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 
 <!-- HOSTS: paper -->
 <section class="paper">
-  <div class="logo-wrap rev logo-maroon"><img class="pglogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S"></div>
+  <img class="rev pglogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S">
   <div class="rev sm it">In the name of Allah, the Most Beneficent<br>&amp; the Most Merciful</div>
   <div class="rev it" style="font-size:24px;line-height:1.2;margin-top:16px;color:var(--ink)">Shaista &amp; Riyaz</div>
   <div class="rev sm it" style="margin-top:6px">Request your gracious presence<br>for the Valima of their son</div>
   <div class="names-container" style="margin-top:22px">
-    <h2 class="rev script gold name">Owaiz</h2>
-    <div class="rev script gold ampersand" style="line-height:1.35;padding:0.28em 0.2em;margin:-8px 0">&amp;</div>
-    <h2 class="rev script gold name">Saleha</h2>
+    <h2 class="rev script gold name name-shimmer">Owaiz</h2>
+    <div class="rev script gold ampersand amp-shimmer">&amp;</div>
+    <h2 class="rev script gold name name-shimmer">Saleha</h2>
   </div>
   <div class="rev sm">D/O of Tahera and Late Mohammed Obaid Patel</div>
   <svg class="rule rev" viewBox="0 0 220 20"></svg>
@@ -175,13 +169,13 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <section class="art" data-ev="valima" data-bg="art/06-palace-nikah.jpg">
   <div class="bg"></div><div class="veil"></div>
   <div class="in" style="padding-bottom:12svh">
-    <div class="logo-wrap rev logo-gold"><img class="pglogo" src="art/os-heart-logo-g1.png" alt="O &amp; S" style="width:76px;margin-bottom:14px"></div>
+    <img class="rev pglogo" src="art/os-heart-logo-g1.png" alt="O &amp; S" style="width:76px;margin-bottom:14px">
     <div class="rev caps" style="font-size:13px">The celebration begins in</div>
     <div class="cd rev" style="margin-top:14px"><div><b class="cdd">00</b><span>days</span></div><div><b class="cdh">00</b><span>hrs</span></div><div><b class="cdm">00</b><span>min</span></div><div><b class="cds">00</b><span>sec</span></div></div>
   </div>
 </section>
 <section class="paper" data-ev="valima" style="justify-content:flex-start;padding-top:200px">
-  <div class="logo-wrap rev logo-maroon"><img class="pglogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S"></div>
+  <img class="rev pglogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S">
   <div class="rev valima-location-text" style="font-size:15px;color:var(--ink2);margin-bottom:8px">Location</div>
   <div class="rev valima-location-text" style="font-size:20px;line-height:1.3;color:var(--ink)">Hajee Saleh Mohammed Ahmed Sait<br>Cutchi Memon Jamath Khana</div>
   <div class="rev valima-location-text" style="font-size:15px;line-height:1.5;color:var(--ink2);margin-top:6px">05th Floor, Kohinoor Hall,<br>No. 276, K. Kamaraj Road, Bangalore</div>
@@ -194,7 +188,7 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <section class="art center" data-bg="art/07-dua-mosque.jpg">
   <div class="bg"></div><div class="veil" style="background:rgba(47,8,18,.25)"></div>
   <div class="in">
-    <div class="logo-wrap rev logo-gold"><img class="pglogo" src="art/os-heart-logo-g1.png" alt="O &amp; S" style="width:64px;margin-bottom:12px"></div>
+    <img class="rev pglogo" src="art/os-heart-logo-g1.png" alt="O &amp; S" style="width:64px;margin-bottom:12px">
     <div class="rev ar gold" style="font-size:30px">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ<br>بَيْنَكُمَا فِي خَيْرٍ</div>
     <svg class="rule rev" viewBox="0 0 220 20"></svg>
     <div class="rev" style="font-size:19px;font-weight:700;font-style:italic;color:#fff;line-height:1.45">Bārakallāhu laka, wa<br>bāraka ‘alayka, wa jama‘a<br>baynakumā fī khayr.</div>
@@ -207,8 +201,8 @@ button{margin-top:22px;width:100%;padding:14px;border:0;border-radius:40px;backg
 <section class="art" data-bg="art/01-hero-garden.jpg">
   <div class="bg"></div><div class="veil"></div>
   <div class="in">
-    <div class="logo-wrap rev logo-maroon"><img class="pglogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:86px"></div>
-    <img class="rev" src="art/closing.gif" alt="Owaiz &amp; Saleha" style="width:auto;max-width:100%;max-height:46svh;height:auto;object-fit:contain;border-radius:16px;border:none;box-shadow:0 16px 40px rgba(0,0,0,.55);margin:0 auto 20px;display:block">
+    <img class="rev pglogo" src="art/os-heart-logo-maroon.png" alt="O &amp; S" style="width:86px;margin:0 auto 14px">
+    <img class="rev" src="art/closing.gif" alt="Owaiz &amp; Saleha" style="width:auto;max-width:260px;max-height:44svh;height:auto;display:block;margin:0 auto 18px;border-radius:14px;border:none;background:transparent;box-shadow:none;padding:0">
     <div class="rev"><a class="btn" id="share" href="#">↗ Share invitation</a></div>
   </div>
 </section>
